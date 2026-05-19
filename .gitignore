@@ -1,0 +1,42 @@
+# --- Maven / build output ---
+target/
+build/
+out/
+
+# --- Compiled output ---
+*.class
+
+# --- Packaged artifacts ---
+*.jar
+*.war
+*.ear
+*.nar
+
+# --- Logs ---
+*.log
+logs/
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# --- Eclipse / STS ---
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# --- VS Code ---
+.vscode/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- Spring Boot ---
+HELP.md
