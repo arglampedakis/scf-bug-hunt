@@ -22,8 +22,8 @@ This repo is your reference. The actual game runs as a **Kahoot** quiz:
 | 3 | Medium           | `service/DiscountCalculator.java` |
 | 4 | Medium           | `service/ReportingService.java`   |
 | 5 | Hard             | `util/ConfigLoader.java`          |
-| 6 | Hard             | `service/InvoiceService.java`     |
-| 7 | **Bonus — hard** | `service/FinancingService.java`   |
+| 6 | Hard             | `service/FinancingService.java`   |
+| 7 | **Bonus — hard** | `service/InvoiceService.java`     |
 
 Note that `InvoiceService.java` carries two bugs — one easy, one hard — in two different methods.
 
