@@ -6,9 +6,9 @@ It contains exactly **7 bugs** of varying difficulty, planted on purpose. Your j
 
 ## How it's played
 
-This repo is your reference. The actual game runs as a **Kahoot** quiz:
+This repo is your reference. The actual game runs as a **Mentimeter** quiz:
 
-1. Argiris will start the Kahoot. Join at **kahoot.it** with the PIN he reads out.
+1. Argiris will start the Mentimeter. Join at **mentimeter.com** with the PIN he reads out.
 2. Each question names a class file (e.g. *"What's the bug in `DiscountCalculator.java`?"*).
 3. You'll see 4 multiple-choice options. Each option points at a **specific line** with a **brief description** of the alleged bug. Pick the right one.
 4. Faster + correct = more points.
